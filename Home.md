@@ -13,3 +13,7 @@ When other people send you friend requests, they will show up on the "Friend Req
 
 ## Places to Cry
 You can find places to cry in several different ways. If you click on the "Locations" page, you can see a list of all locations as well as search through them. From there, you can also click on "Locations Near Me" at the bottom of the page to find places to cry using geolocation. 
+
+Some places are indoors, so Indoor Locations are related to Locations with an "is-a" relationship. You can list, search, and create Indoor Locations in the same way as Locations by clicking on "Indoor Locations" on the "Locations" page.
+
+You can add new places to cry by clicking on "New Location" on the "Locations" page. You can input longitude and latitude manually, or you can click on the "Autopopulate my location" button to let your browser handle geolocation. If the new location is indoors, you should create a new indoor location first to include more information!
