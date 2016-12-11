@@ -16,4 +16,4 @@ You can find places to cry in several different ways. If you click on the "Locat
 
 Some places are indoors, so Indoor Locations are related to Locations with an "is-a" relationship. You can list, search, and create Indoor Locations in the same way as Locations by clicking on "Indoor Locations" on the "Locations" page.
 
-You can add new places to cry by clicking on "New Location" on the "Locations" page. You can input longitude and latitude manually, or you can click on the "Autopopulate my location" button to let your browser handle geolocation. If the new location is indoors, you should create a new indoor location first to include more information!
+You can add new places to cry by clicking on "New Location" on the "Locations" page. You can input longitude and latitude manually, or you can click on the "Autopopulate my location" button to let your browser handle geolocation. If the new location is indoors, you should create a new indoor location first to include more information! If you made a mistake when creating a location, you can edit it later. 
