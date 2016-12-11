@@ -19,3 +19,10 @@ Some places are indoors, so Indoor Locations are related to Locations with an "i
 You can add new places to cry by clicking on "New Location" on the "Locations" page. You can input longitude and latitude manually, or you can click on the "Autopopulate my location" button to let your browser handle geolocation. If the new location is indoors, you should create a new indoor location first to include more information! If you made a mistake when creating a location, you can edit it later. 
 
 When you are viewing a location, you can rate it with an upvote or downvote. You can also check in to that location if you are crying there now. 
+
+## Events
+You can see and search all events on the "Events" page. An event consists of a location (where to cry) and a time (when to cry). 
+
+If you want to cry with your friends, you can create a new event by clicking "Create a new event" on the "Events" page and choosing a time and place. Once you create an event, you can invite your friends by typing their Case ID in the text field and clicking "Invite". 
+
+If you find an event you like, you can RSVP to it. If a friend invites to an event, you can see their invitation on the "Invitations" page. If you change your mind after responding, you can also update your RSVP status!
